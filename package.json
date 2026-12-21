@@ -49,7 +49,7 @@
     "fake-indexeddb": "^6.2.9",
     "jsdom": "^31.2.0",
     "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "react-devtools": "^8.0.0",
     "tailwindcss": "^4.1.17",
     "typescript": "^7.0.2",
